@@ -5,3 +5,5 @@ extrafont::font_import()
 
 Note:  every time, you need to load the fonts 
 loadfonts(device = "win")
+
+we're using extrafonts instead of showtext because we couldn't find Arial + Georgia on showtext
